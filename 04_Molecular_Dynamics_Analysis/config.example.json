@@ -1,0 +1,27 @@
+{
+  "psf": null,
+  "initial_coordinates": null,
+  "initial_format": null,
+  "trajectory": null,
+  "first_dcd_frame_ps": null,
+  "frame_interval_ps": null,
+  "summary_end_ps": null,
+  "strands": {
+    "D1": null,
+    "D2": null
+  },
+  "nanocarbon_selection": null,
+  "output_dir": "results",
+  "initial_box_A": null,
+  "contact_distance": {
+    "nucleobase": null,
+    "backbone": null,
+    "surface_atoms": null,
+    "periodic": null,
+    "include_initial": null,
+    "cutoff_A": null,
+    "counting": null,
+    "bin_width_A": null,
+    "max_distance_A": null
+  }
+}
